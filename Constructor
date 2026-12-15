@@ -1,0 +1,29 @@
+import java.util.Scanner;
+
+class Student {
+    String name;
+    int roll;
+    int marks;
+
+    void display() {
+        System.out.println("Name : " + name);
+        System.out.println("Roll : " + roll);
+        System.out.println("Marks : " + marks);
+    }
+
+    public static void main(String[] args) {
+        Scanner s = new Scanner(System.in);
+
+        Student s1 = new Student();
+
+        System.out.print("Enter Name: ");
+        s1.name = s.nextLine();
+        System.out.print("Enter Roll: ");
+        s1.roll = s.nextInt();
+        System.out.print("Enter Marks: ");
+        s1.marks = s.nextInt();
+
+        System.out.println();
+        s1.display();
+    }
+}
